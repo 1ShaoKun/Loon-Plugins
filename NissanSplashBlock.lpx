@@ -1,7 +1,7 @@
 #!name=东风日产去广告
 #!desc=拦截日产智联开屏广告新接口 advertapp
 #!author=Muse
-#!icon=https://raw.githubusercontent.com/1ShaoKun/Loon-Plugins/main/icons/Nissan.png
+#!icon=https://cdn.jsdelivr.net/gh/1ShaoKun/Loon-Plugins@main/icons/Nissan.png
 #!date=2026-12-30
 
 [Rewrite]
