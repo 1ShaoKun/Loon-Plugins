@@ -1,0 +1,11 @@
+#!name = 东风日产去广告
+#!desc = 拦截日产智联开屏广告新接口 advertapp
+#!author = Muse
+#!icon = https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/NissanIntelligentConnect.png
+#!date = 2026-12-30
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/oneapph5\.dongfeng-nissan\.com\.cn\/mb-gw\/ly-mp-iov-forwarding-service\/iov\/login\/advertapp\//i then reject_dict(200)
+
+[MitM]
+hostname = oneapph5.dongfeng-nissan.com.cn
