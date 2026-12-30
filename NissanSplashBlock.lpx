@@ -1,10 +1,9 @@
-#!name=东风日产去广告
-#!desc=拦截日产智联开屏广告新接口 advertapp
-#!author=Muse
-#!tag=去广告
-#!homepage=https://github.com/1ShaoKun/Loon-Plugins
-#!icon=https://raw.githubusercontent.com/1ShaoKun/Loon-Plugins/main/icons/Nissan120.png
-#!date=2026-12-30 18:45:00
+#!name = 东风日产去广告
+#!desc = 拦截日产智联开屏广告新接口 advertapp
+#!author = Muse
+#!homepage = https://github.com/1ShaoKun/Loon-Plugins
+#!icon = https://raw.githubusercontent.com/1ShaoKun/Loon-Plugins/main/icons/Nissan120.png
+#!date = 2026-12-30
 
 [Rewrite]
 request if ${url} ~= /^https?:\/\/oneapph5\.dongfeng-nissan\.com\.cn\/mb-gw\/ly-mp-iov-forwarding-service\/iov\/login\/advertapp\//i then reject_dict(200)
